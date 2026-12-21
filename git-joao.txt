@@ -1,0 +1,5 @@
+Comandos de Git - João Machado
+
+git add - adiciona ficheiros à área de preparação.
+git commit -m - regista as alterações preparadas, com uma mensagem.
+git branch - mostra os ramos do repositório.
