@@ -1,0 +1,5 @@
+Comandos da linha de comandos (Atividade de Aula 1)
+
+pwd - mostra o caminho da pasta atual.
+ls -l - lista os ficheiros da pasta com detalhes.
+mkdir - apaga uma pasta.
