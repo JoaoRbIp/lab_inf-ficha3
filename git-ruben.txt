@@ -1,0 +1,6 @@
+Comandos de Git - Ruben
+
+git clone - copia um repositorio remoto para o computador.
+git switch -c - cria um ramo novo e muda para ele.
+git push - envia os commits locais para o GitHub.
+git pull - recebe as alteracoes do GitHub e junta-as ao ramo local.
