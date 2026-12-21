@@ -1,0 +1,7 @@
+Comandos de Git - Yander
+
+git status - mostra o estado dos ficheiros do repositorio.
+git log --oneline - mostra o historico de commits, um por linha.
+git diff - mostra as alterações ainda não preparadas.
+
+
