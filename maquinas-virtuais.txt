@@ -1,0 +1,5 @@
+Comandos de máquinas virtuais (Atividade de Aula 2)
+
+sudo apt update - atualiza a lista de pacotes disponíveis.
+lsb_release -a - mostra a versão do Ubuntu instalada.
+sudo eject /dev/sr0 - ejeta o CD virtual da máquina.
