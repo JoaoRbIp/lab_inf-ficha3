@@ -1,0 +1,5 @@
+Comandos de Git - Tiago
+
+git init - cria um repositório Git novo na pasta atual.
+git remote -v - mostra os repositórios remotos configurados.
+git merge - junta outro ramo ao ramo atual.
