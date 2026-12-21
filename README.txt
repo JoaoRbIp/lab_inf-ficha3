@@ -1,4 +1,4 @@
-Guia de comandos – Lab_Inf LESI
+Guia prático de comandos – Lab_Inf LESI
 
 Elementos do Grupo:
 - a32139 João Paulo Mendes Ribeiro
